@@ -14,11 +14,33 @@ This is a read-only technical reference, not an unattended installer or a place 
 
 ## What your media server can look like
 
-Jellyfin provides a graphical media library for browsing movies and TV shows, with cover artwork, search, filters, favorites and collections. Individual media pages can display descriptions, genres, cast and crew, related titles, and selectable audio and subtitle tracks.
+Jellyfin provides a graphical media library for browsing movies and TV shows, with cover artwork, search, filters, favorites and collections.
+
+### Browse your media library
+
+![Jellyfin movie library with illustrative demo posters](screenshots/jellyfin-movies-showcase.webp)
+
+### Explore movie details
+
+Individual media pages can display descriptions, genres, artwork and selectable audio and subtitle tracks.
+
+![Jellyfin movie detail page with illustrative demo metadata](screenshots/jellyfin-item-details-showcase.webp)
+
+### Discover cast and related titles
+
+Cast and crew information and related-title recommendations help you explore your library.
+
+![Jellyfin cast and crew and related-title recommendations with illustrative demo content](screenshots/jellyfin-cast-and-recommendations-showcase.webp)
+
+### Manage your media server
 
 A separate web-based administration interface allows you to manage media libraries, scan for new content, configure display and metadata preferences, and manage users and playback settings.
 
-The exact appearance depends on the client, Jellyfin version, theme and available metadata. The visual examples for this guide are illustrative, AI-edited previews based on Jellyfin interfaces with fictional demo media, rather than unmodified screenshots or media supplied with the project.
+![Jellyfin administration: movie and television library management](screenshots/jellyfin-admin-libraries-overview.webp)
+
+![Jellyfin administration: library display settings](screenshots/jellyfin-admin-display-settings.webp)
+
+*The examples above are AI-edited illustrations based on Jellyfin interfaces with fictional demonstration media and metadata. They are not unmodified screenshots, bundled media or installation steps. The actual appearance depends on the client, Jellyfin version, theme and available metadata.*
 
 ## Installation guides
 
