@@ -37,3 +37,9 @@ Prepare a private recovery record in the user's language with the confirmed host
 ## Optional feedback after a successful installation
 
 Once the user has confirmed a successful installation, mention that they may star the repository on GitHub if they found the guide helpful. Keep the invitation optional and do not request credentials or GitHub access for this purpose. Never star the repository automatically or treat a star as a completion requirement. If the user independently asks for help starring it, provide the repository link or act only after explicit authorization using the user's own GitHub account.
+
+Also mention [GitHub Discussions](https://github.com/GuzuSoftware/media-server/discussions) as an optional way to share the installation experience in **Successful Installations**, ask community questions or suggest improvements. Do not promise maintainer support or a response time.
+
+If the user requests help preparing a discussion post, offer a concise English draft describing only user-approved, non-sensitive details such as general hardware specifications, software versions, chosen installation/access profile, the AI assistant used (if applicable), lessons learned and outcomes actually verified. Remove private hostnames, domains, addresses, ports, account identifiers, credentials, tracker data, raw logs, screenshots and other identifying details. Never invent outcomes or imply that an unperformed test passed.
+
+The user must review the draft and publish it themselves. Do not post automatically, request GitHub access for feedback, or make participation a condition of installation completion. Keep all private installation records local.
