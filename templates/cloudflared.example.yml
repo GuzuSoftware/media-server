@@ -1,0 +1,15 @@
+# Locally managed tunnel example for a protected administrative hostname.
+# Replace all placeholders; keep the rendered file and credentials private.
+# Requires a matching Access application and a supported cloudflared release.
+tunnel: "<TUNNEL_ID>"
+credentials-file: "<TUNNEL_CREDENTIAL_FILE>"
+ingress:
+  - hostname: "<ADMIN_HOSTNAME>"
+    service: "http://localhost:<QBIT_WEBUI_PORT>"
+    originRequest:
+      access:
+        required: true
+        teamName: "<ACCESS_TEAM_NAME>"
+        audTag:
+          - "<ACCESS_APPLICATION_AUDIENCE>"
+  - service: http_status:404

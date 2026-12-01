@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-labelledby="title description">
+<title id="title">Media lifecycle with continuous seeding</title><desc id="description">Completed torrent payload remains at its managed path for peer uploads, while an independent copy goes to the media library; the tracker records applicable credit.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0L8 4L0 8Z" fill="#486379"/></marker></defs>
+<rect width="1000" height="620" rx="16" fill="white"/>
+<style>text{font-family:system-ui,-apple-system,Segoe UI,sans-serif;fill:#142d45}.h{font-size:30px;font-weight:700}.sub{font-size:17px;fill:#486379}.label{font-size:20px;font-weight:700}.detail{font-size:16px}.small{font-size:15px;fill:#486379}.blue{fill:#e8f4ff;stroke:#176baf}.green{fill:#e7f7f3;stroke:#147d73}.amber{fill:#fff4dc;stroke:#94610e}.gray{fill:#eef3f6;stroke:#8296a7}.card{stroke-width:1.5;rx:12}.flow{stroke:#486379;stroke-width:2;fill:none;stroke-linejoin:round;marker-end:url(#arrow)}.line{stroke:#486379;stroke-width:2;fill:none}.dash{stroke-dasharray:6 4}</style>
+
+<text x="40" y="52" class="h">Media lifecycle with continuous seeding</text>
+<text x="40" y="83" class="sub">Default model · independent import · separate upload and playback</text>
+<rect class="card blue" x="40" y="118" width="270" height="88"/><text class="label" x="58" y="151">01  Add torrent</text><text class="detail" x="58" y="178">Authorized content</text>
+<path class="flow" d="M310 162H365"/>
+<rect class="card blue" x="365" y="118" width="270" height="88"/><text class="label" x="383" y="151">02  Download</text><text class="detail" x="383" y="178">qBittorrent manages paths</text>
+<path class="flow" d="M635 162H690"/>
+<rect class="card green" x="690" y="118" width="270" height="88"/><text class="label" x="708" y="151">03  Complete</text><text class="detail" x="708" y="178">Verify all required files</text>
+<path class="flow" d="M825 206V248H240V280"/><path class="flow" d="M825 248H760V280"/>
+<rect class="card blue" x="40" y="280" width="400" height="110"/><text class="label" x="58" y="313">04A  Continue seeding</text><text class="detail" x="58" y="342">Original payload stays in managed storage.</text><text class="detail" x="58" y="367">qBittorrent reads and uploads to peers.</text>
+<rect class="card green" x="560" y="280" width="400" height="110"/><text class="label" x="578" y="313">04B  Import independent copy</text><text class="detail" x="578" y="342">Organize, rename and normalize permissions.</text><text class="detail" x="578" y="367">Original seed data is unchanged.</text>
+<path class="flow" d="M240 390V428"/><path class="flow" d="M760 390V428"/>
+<rect class="card amber" x="40" y="428" width="400" height="102"/><text class="label" x="58" y="460">05A  Confirm tracker credit</text><text class="detail" x="58" y="487">Check upload counters, ratio and seed time.</text><text class="detail" x="58" y="511">Keep data until obligations are satisfied.</text>
+<rect class="card green" x="560" y="428" width="400" height="102"/><text class="label" x="578" y="460">05B  Jellyfin playback</text><text class="detail" x="578" y="487">Scan finished library and play on clients.</text><text class="detail" x="578" y="511">Playback is independent of seed activity.</text>
+<line x1="40" y1="565" x2="960" y2="565" stroke="#dbe4ea"/><text class="small" x="40" y="595">Single-payload alternatives: client-managed relocation or compatible hard links. See the seeding guide.</text>
+</svg>

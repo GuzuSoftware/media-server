@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640" role="img" aria-labelledby="title description">
+<title id="title">System architecture</title><desc id="description">Jellyfin serves finished media, qBittorrent downloads and seeds original payloads to authorized peers, with separate tracker accounting and controlled administrative access.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0L8 4L0 8Z" fill="#486379"/></marker></defs>
+<rect width="1000" height="640" rx="16" fill="white"/>
+<style>text{font-family:system-ui,-apple-system,Segoe UI,sans-serif;fill:#142d45}.h{font-size:30px;font-weight:700}.sub{font-size:17px;fill:#486379}.label{font-size:20px;font-weight:700}.detail{font-size:16px}.small{font-size:15px;fill:#486379}.blue{fill:#e8f4ff;stroke:#176baf}.green{fill:#e7f7f3;stroke:#147d73}.amber{fill:#fff4dc;stroke:#94610e}.gray{fill:#eef3f6;stroke:#8296a7}.card{stroke-width:1.5;rx:12}.flow{stroke:#486379;stroke-width:2;fill:none;stroke-linejoin:round;marker-end:url(#arrow)}.line{stroke:#486379;stroke-width:2;fill:none}.dash{stroke-dasharray:6 4}</style>
+
+<text x="40" y="52" class="h">System architecture</text><text x="40" y="83" class="sub">Native Linux services · controlled access · independent media and seed paths</text>
+<rect class="card blue" x="40" y="112" width="280" height="82"/><text class="label" x="58" y="144">Media clients</text><text class="detail" x="58" y="169">Local or approved remote access</text>
+<rect class="card amber" x="360" y="112" width="280" height="82"/><text class="label" x="378" y="144">Administrator</text><text class="detail" x="378" y="169">LAN, VPN or protected gateway</text>
+<rect class="card blue" x="680" y="112" width="280" height="82"/><text class="label" x="698" y="144">Authorized torrent peers</text><text class="detail" x="698" y="169">Download and upload payload</text>
+<rect x="40" y="240" width="920" height="326" rx="14" fill="#f7fafb" stroke="#8296a7" stroke-dasharray="6 4"/>
+<text class="small" x="58" y="263">UBUNTU SERVER</text>
+<path class="flow" d="M180 194V282"/><path class="flow" d="M500 194V218H630V282"/>
+<path class="flow" d="M760 194V282"/><path class="flow" d="M840 282V194"/>
+<rect class="card blue" x="65" y="282" width="330" height="96"/><text class="label" x="83" y="314">Jellyfin</text><text class="detail" x="83" y="341">Library indexing and playback</text><text class="small" x="83" y="362">Native user authentication</text>
+<rect class="card blue" x="605" y="282" width="330" height="96"/><text class="label" x="623" y="314">qBittorrent</text><text class="detail" x="623" y="341">Download management and seeding</text><text class="small" x="623" y="362">Native admin authentication</text>
+<path class="flow" d="M770 378V423"/><path class="flow" d="M710 423V378"/><path class="flow" d="M230 423V378"/>
+<rect class="card green" x="65" y="423" width="330" height="95"/><text class="label" x="83" y="455">Finished media library</text><text class="detail" x="83" y="482">Movies, shows and music</text>
+<rect class="card green" x="605" y="423" width="330" height="95"/><text class="label" x="623" y="455">Managed seed payload</text><text class="detail" x="623" y="482">Completed downloads retained</text>
+<path class="flow" d="M605 471H395"/><text class="small" x="500" y="453" text-anchor="middle">Copy / import</text>
+<text class="small" x="58" y="547">Verified media mount · distinct service identities · mount-aware startup</text>
+<line x1="40" y1="588" x2="960" y2="588" stroke="#dbe4ea"/><text class="small" x="40" y="616">Tracker accounting is separate from peer traffic. Never expose the administrative Web UI directly.</text>
+</svg>

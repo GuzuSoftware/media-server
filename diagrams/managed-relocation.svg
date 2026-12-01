@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="630" viewBox="0 0 1000 630" role="img" aria-labelledby="title description">
+<title id="title">Single-payload seeding and metadata</title><desc id="description">qBittorrent moves completed media into a library, updates its mapping and continues to seed. Jellyfin retrieves display metadata without renaming the shared payload. External physical changes can interrupt seeding.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#486379"/></marker></defs>
+<rect width="1000" height="630" rx="16" fill="#ffffff"/>
+<g font-family="system-ui, sans-serif" fill="#142d45">
+<text x="40" y="52" font-size="30" font-weight="700">Single-payload seeding and metadata</text>
+<text x="40" y="82" font-size="17" fill="#486379">One completed payload · two independent services</text>
+<rect x="260" y="112" width="480" height="82" rx="12" fill="#e8f4ff" stroke="#176baf"/>
+<text x="500" y="145" font-size="22" font-weight="700" text-anchor="middle">qBittorrent downloads to incomplete area</text>
+<text x="500" y="173" font-size="16" text-anchor="middle">Outside the finished Jellyfin libraries</text>
+<path d="M500 194V238" stroke="#486379" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="515" y="219" font-size="15" fill="#486379">Client-managed completed move</text>
+<rect x="260" y="238" width="480" height="90" rx="12" fill="#e7f7f3" stroke="#147d73"/>
+<text x="500" y="270" font-size="22" font-weight="700" text-anchor="middle">Completed Movies / Shows library</text>
+<text x="500" y="299" font-size="16" text-anchor="middle">One payload · correct client mapping · unchanged bytes</text>
+<path d="M500 328V349H260V376 M500 349H740V376" stroke="#486379" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="40" y="376" width="440" height="115" rx="12" fill="#e8f4ff" stroke="#176baf"/>
+<text x="60" y="409" font-size="22" font-weight="700">qBittorrent</text>
+<text x="60" y="438" font-size="17">Read mapped payload and upload to peers.</text>
+<text x="60" y="465" font-size="17">Confirm tracker credit and retention policy.</text>
+<rect x="520" y="376" width="440" height="115" rx="12" fill="#e7f7f3" stroke="#147d73"/>
+<text x="540" y="409" font-size="22" font-weight="700">Jellyfin</text>
+<text x="540" y="438" font-size="17">Identify media, fetch titles and artwork.</text>
+<text x="540" y="465" font-size="17">Display and play without physical renaming.</text>
+<rect x="40" y="518" width="920" height="76" rx="12" fill="#fff4dc" stroke="#94610e"/>
+<text x="60" y="548" font-size="19" font-weight="700" fill="#94610e">Preserve the seed mapping</text>
+<text x="60" y="575" font-size="16">If physical changes are needed, use client-managed paths or a separate copy / verified hard link.</text>
+</g></svg>

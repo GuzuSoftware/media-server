@@ -1,0 +1,28 @@
+# Example only. Replace every placeholder before installing.
+# Use an existing suitable package unit instead of creating duplicates.
+# Confirm the executable, user, group, home and installed command-line options.
+[Unit]
+Description=qBittorrent headless download service
+Wants=network-online.target
+After=network-online.target
+RequiresMountsFor=<MEDIA_ROOT>
+ConditionPathIsMountPoint=<MEDIA_ROOT>
+ConditionPathIsReadWrite=<MEDIA_ROOT>
+# Obtain the actual mount unit with systemd-escape --path --suffix=mount.
+BindsTo=<MEDIA_MOUNT_UNIT>
+After=<MEDIA_MOUNT_UNIT>
+
+[Service]
+Type=simple
+User=<QBIT_USER>
+Group=<DOWNLOAD_GROUP>
+Environment=HOME=<QBIT_HOME>
+# Separate-copy profile. For managed relocation use the dedicated
+# shared library group and UMask=0027; see docs/permissions.md.
+UMask=0007
+ExecStart=<QBIT_BINARY> --webui-port=<QBIT_WEBUI_PORT>
+Restart=on-failure
+RestartSec=5s
+
+[Install]
+WantedBy=multi-user.target

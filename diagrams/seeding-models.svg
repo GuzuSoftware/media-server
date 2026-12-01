@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-labelledby="title description">
+<title id="title">Three ways to preserve seeding</title><desc id="description">Compare independent copy, client-managed relocation and hard-link models, with data storage and deletion consequences.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0L8 4L0 8Z" fill="#486379"/></marker></defs>
+<rect width="1000" height="620" rx="16" fill="white"/>
+<style>text{font-family:system-ui,-apple-system,Segoe UI,sans-serif;fill:#142d45}.h{font-size:30px;font-weight:700}.sub{font-size:17px;fill:#486379}.label{font-size:20px;font-weight:700}.detail{font-size:16px}.small{font-size:15px;fill:#486379}.blue{fill:#e8f4ff;stroke:#176baf}.green{fill:#e7f7f3;stroke:#147d73}.amber{fill:#fff4dc;stroke:#94610e}.gray{fill:#eef3f6;stroke:#8296a7}.card{stroke-width:1.5;rx:12}.flow{stroke:#486379;stroke-width:2;fill:none;stroke-linejoin:round;marker-end:url(#arrow)}.line{stroke:#486379;stroke-width:2;fill:none}.dash{stroke-dasharray:6 4}</style>
+
+<text x="40" y="52" class="h">Three ways to preserve seeding</text>
+<text x="40" y="83" class="sub">Choose before configuring download categories and library permissions.</text>
+<rect class="card gray" x="40" y="112" width="290" height="413"/><text class="label" x="58" y="146">Independent copy</text><text class="small" x="58" y="171">Default · isolated permissions</text>
+<rect class="card blue" x="58" y="194" width="254" height="69"/><text class="label" x="76" y="221">qBittorrent</text><text class="detail" x="76" y="245">Original payload retained</text>
+<path class="flow" d="M185 263V300"/><text class="small" x="200" y="285">Copy</text>
+<rect class="card green" x="58" y="300" width="254" height="69"/><text class="label" x="76" y="327">Jellyfin library</text><text class="detail" x="76" y="351">Independent media copy</text>
+<text class="detail" x="58" y="405">Two payload copies on disk.</text><text class="detail" x="58" y="433">Rename the library copy freely.</text><text class="detail" x="58" y="461">Retain the original for seeding.</text><text class="detail" x="58" y="489">Deletion remains independent.</text>
+<rect class="card gray" x="355" y="112" width="290" height="413"/><text class="label" x="373" y="146">Managed relocation</text><text class="small" x="373" y="171">One payload · shared lifecycle</text>
+<rect class="card blue" x="373" y="194" width="254" height="69"/><text class="label" x="391" y="221">qBittorrent</text><text class="detail" x="391" y="245">Set Location updates paths</text>
+<path class="flow" d="M500 263V300"/><text class="small" x="515" y="285">Move</text>
+<rect class="card green" x="373" y="300" width="254" height="69"/><text class="label" x="391" y="327">Shared final payload</text><text class="detail" x="391" y="351">Jellyfin reads the same files</text>
+<text class="detail" x="373" y="405">One payload on disk.</text><text class="detail" x="373" y="433">Keep client mapping accurate.</text><text class="detail" x="373" y="461">Scope destination permissions.</text><text class="detail" x="373" y="489">Coordinate deletion carefully.</text>
+<rect class="card gray" x="670" y="112" width="290" height="413"/><text class="label" x="688" y="146">Hard links</text><text class="small" x="688" y="171">Advanced · same filesystem</text>
+<rect class="card blue" x="688" y="194" width="254" height="69"/><text class="label" x="706" y="221">qBittorrent path</text><text class="detail" x="706" y="245">Original name retained</text>
+<path class="line" d="M815 263V300"/><text class="small" x="830" y="285">Same inode</text>
+<rect class="card green" x="688" y="300" width="254" height="69"/><text class="label" x="706" y="327">Jellyfin path</text><text class="detail" x="706" y="351">Another directory entry</text>
+<text class="detail" x="688" y="405">One payload on disk.</text><text class="detail" x="688" y="433">Different names are possible.</text><text class="detail" x="688" y="461">File modes and bytes are shared.</text><text class="detail" x="688" y="489">Never edit shared bytes in place.</text>
+<line x1="40" y1="562" x2="960" y2="562" stroke="#dbe4ea"/><text class="small" x="40" y="591">All models: verify actual payload paths, integrity, upload counters and tracker credit.</text>
+</svg>

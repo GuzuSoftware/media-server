@@ -1,0 +1,51 @@
+# Copy to a protected local location outside this repository.
+# Fill only applicable fields with verified values. Do not store secrets here.
+server:
+  hostname: "<SERVER_HOSTNAME>"
+  os_release: "<SUPPORTED_UBUNTU_RELEASE>"
+  administrator: "<ADMIN_USER>"
+  architecture: "<CPU_ARCHITECTURE>"
+network:
+  access_profile: "lan-only"
+  lan_address: "<SERVER_LAN_ADDRESS>"
+  trusted_subnet: "<TRUSTED_SUBNET>"
+  ssh_port: "<SSH_PORT>"
+  dns_provider: null
+  registrar: null
+storage:
+  mount_point: "<MEDIA_ROOT>"
+  filesystem_type: "<FILESYSTEM_TYPE>"
+  filesystem_uuid: "<MEDIA_UUID>"
+  mount_unit: "<MEDIA_MOUNT_UNIT>"
+  download_group: "<DOWNLOAD_GROUP>"
+  library_group: "<LIBRARY_GROUP>"
+  shared_library_group: null  # managed-relocation profile only
+  operator: "<OPERATOR>"
+  backup_destination: "<PRIVATE_BACKUP_DESTINATION>"
+qbittorrent:
+  unit: "<QBIT_SERVICE_UNIT>"
+  user: "<QBIT_USER>"
+  home: "<QBIT_HOME>"
+  webui_port: "<QBIT_WEBUI_PORT>"
+  peer_port: "<QBIT_PEER_PORT>"
+  download_path: "<MEDIA_ROOT>/downloads"
+  incomplete_path: "<MEDIA_ROOT>/downloads/incomplete"
+  seeding_storage_model: "independent-copy"  # or managed-relocation / hard-links
+  tracker_retention_policy: "<LOCAL_POLICY_REFERENCE>"
+  share_limit_action: "<VERIFIED_ACTION>"
+jellyfin:
+  unit: "<JELLYFIN_UNIT>"
+  user: "<JELLYFIN_USER>"
+  web_port: "<JELLYFIN_PORT>"
+  library_paths:
+    movies: "<MEDIA_ROOT>/movies"
+    series: "<MEDIA_ROOT>/series"
+  deletion_enabled: false
+  metadata_providers: []  # confirmed providers for the installed version
+remote_access:
+  admin_hostname: null
+  media_hostname: null
+  provider: null
+  identity_provider: null
+  authorized_identity_reference: null
+  secret_store_reference: null

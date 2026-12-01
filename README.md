@@ -1,2 +1,86 @@
-# media-server
-A comprehensive technical guide for building, configuring and maintaining a personal media server, with AI-assisted installation instructions. Free for non-commercial use.
+# Media Server
+
+A technical knowledge base for building, configuring, securing and maintaining a personal self-hosted media server using Ubuntu Server LTS, Jellyfin, qBittorrent, systemd and dedicated media storage.
+
+![System architecture: controlled local and optional remote access, separate services and storage](diagrams/architecture.svg)
+
+## Choose your approach
+
+**Manual installation:** follow the [ordered installation workflow](ai/installation-workflow.md), adapting each step to your hardware and requirements.
+
+**AI-assisted installation:** share this repository with your preferred assistant and use the [installation prompt](ai/installation-prompt.md). Ask it to follow [AGENTS.md](AGENTS.md), discover your requirements and guide you in your preferred language.
+
+This is a read-only technical reference, not an unattended installer or a place to store personal deployment data. Your configuration, credentials, backups and recovery records remain in your own private environment. Confirm all placeholder values and software-version compatibility before applying commands.
+
+## Installation guides
+
+| Guide | Purpose |
+| --- | --- |
+| [Architecture](docs/architecture.md) | Components, access profiles and data flow |
+| [Hardware requirements](docs/hardware-requirements.md) | Select and inspect the server |
+| [Operating system](docs/operating-system.md) | Prepare Ubuntu Server and administration |
+| [Storage](docs/storage.md) | Mount and protect the media volume |
+| [Permissions](docs/permissions.md) | Separate identities, group access and persistent inheritance |
+| [qBittorrent](docs/qbittorrent.md) | Headless download service and categories |
+| [Jellyfin](docs/jellyfin.md) | Media libraries, playback and user access |
+| [Metadata and identification](docs/metadata.md) | Recognize movies and multi-season shows without breaking torrent paths |
+| [Media management](docs/media-management.md) | Import, naming, seeding and library organization |
+| [Seeding and tracker requirements](docs/seeding.md) | Keep torrents available after import or relocation; verify actual uploads |
+| [Networking](docs/networking.md) | Local access and firewall |
+| [Remote access](docs/remote-access.md) | VPN, authenticated tunnel and optional HTTPS media proxy |
+| [Security](docs/security.md) | Authentication, privileges and privacy |
+| [Verification](docs/verification.md) | Check the user's installed system |
+| [Backup and recovery](docs/backup-and-recovery.md) | Protect and restore data and settings |
+| [Maintenance](docs/maintenance.md) | Updates and regular operation |
+| [Troubleshooting](docs/troubleshooting.md) | Diagnose common symptoms safely |
+| [References](docs/references.md) | Upstream technical documentation |
+
+## How media reaches your clients
+
+![Media workflow from authorized downloads through seeding and independent library import to playback](diagrams/media-workflow.svg)
+
+Seeding can continue independently of library playback. With client-managed relocation, qBittorrent and Jellyfin can use one completed payload without a second copy. Prefer metadata identification over physical file renaming. Choose a [storage and seeding model](docs/seeding.md) and verify the actual tracker requirements before removing the original payload.
+
+![Three ways to preserve seeding during library organization](diagrams/seeding-models.svg)
+
+![Single-payload workflow with qBittorrent-managed relocation and Jellyfin metadata identification](diagrams/managed-relocation.svg)
+
+## AI-assisted setup
+
+![AI installation workflow: discovery, inspection, planning, approval, execution, verification and private handover](diagrams/ai-installation.svg)
+
+| AI resource | Purpose |
+| --- | --- |
+| [Agent instructions](AGENTS.md) | Behavior, safety and deployment boundaries |
+| [Installation prompt](ai/installation-prompt.md) | Start a conversation with an assistant |
+| [Requirements discovery](ai/requirements-discovery.md) | Gather only the information relevant to the deployment |
+| [Configuration decisions](ai/configuration-decisions.md) | Choose storage, access and permission profiles |
+| [Installation workflow](ai/installation-workflow.md) | Ordered implementation and local handover |
+
+## Configuration examples
+
+| Template | Purpose |
+| --- | --- |
+| [Server profile](templates/server-profile.example.yaml) | A private local record of confirmed settings |
+| [fstab](templates/fstab.example) | Dedicated ext4 media mount |
+| [qBittorrent systemd unit](templates/qbittorrent.service.example) | Service identity and mount guard |
+| [Cloudflare tunnel](templates/cloudflared.example.yml) | Optional protected administrative origin |
+
+These are examples, not ready-to-deploy configurations. Replace every placeholder in a private local copy and review it against your environment. Do not copy real values back to the repository.
+
+## More architecture diagrams
+
+- [Network access profiles](diagrams/network-access.svg)
+- [Storage and permissions](diagrams/storage-architecture.svg)
+
+## Scope and license
+
+The reference describes native Ubuntu services; it is not a Docker or NAS distribution guide. It does not redistribute software packages or media. Consult upstream documentation for version-specific or hardware-specific behavior. Use only content you are authorized to store and distribute.
+
+The original materials are free for non-commercial use under the [license](LICENSE). No source attribution is required. Third-party software, services and materials retain their own licenses and terms.
+
+## Support this project
+
+If this guide helped you successfully set up your media server, consider giving this repository a star on GitHub. Your feedback helps us understand whether the documentation is useful and helps others discover it. Thank you for your support!
+
+Starring is entirely optional and is not a condition of using the guide.

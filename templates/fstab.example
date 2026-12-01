@@ -1,0 +1,4 @@
+# Example for a verified existing ext4 media filesystem.
+# Replace placeholders; do not copy this over the system fstab.
+# Confirm the filesystem UUID, mount point and applicable options first.
+UUID=<MEDIA_UUID> <MEDIA_ROOT> ext4 defaults,nofail 0 2
