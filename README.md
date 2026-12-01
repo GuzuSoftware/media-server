@@ -84,3 +84,13 @@ The original materials are free for non-commercial use under the [license](LICEN
 If this guide helped you successfully set up your media server, consider giving this repository a star on GitHub. Your feedback helps us understand whether the documentation is useful and helps others discover it. Thank you for your support!
 
 Starring is entirely optional and is not a condition of using the guide.
+
+## Community discussions
+
+Visit [GitHub Discussions](https://github.com/GuzuSoftware/media-server/discussions) to share successful installations, ask questions, exchange practical advice or suggest improvements to the documentation.
+
+If you have completed a setup, consider sharing your general hardware specifications, operating system, chosen installation and access profiles, and AI-assisted installation experience in **Successful Installations**. Share only information you are comfortable making public.
+
+Discussions are community-driven. Individual technical support and response times are not guaranteed. Please use English where possible, respect other participants, and never publish credentials, private network details, domains used by your server, tracker passkeys, private configuration files, unredacted logs or other identifying deployment data. Do not share unauthorized media or links to unauthorized copies.
+
+Participation is entirely optional and is not required to use this guide.
