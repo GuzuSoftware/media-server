@@ -12,6 +12,14 @@ A technical knowledge base for building, configuring, securing and maintaining a
 
 This is a read-only technical reference, not an unattended installer or a place to store personal deployment data. Your configuration, credentials, backups and recovery records remain in your own private environment. Confirm all placeholder values and software-version compatibility before applying commands.
 
+## What your media server can look like
+
+Jellyfin provides a graphical media library for browsing movies and TV shows, with cover artwork, search, filters, favorites and collections. Individual media pages can display descriptions, genres, cast and crew, related titles, and selectable audio and subtitle tracks.
+
+A separate web-based administration interface allows you to manage media libraries, scan for new content, configure display and metadata preferences, and manage users and playback settings.
+
+The exact appearance depends on the client, Jellyfin version, theme and available metadata. The visual examples for this guide are illustrative, AI-edited previews based on Jellyfin interfaces with fictional demo media, rather than unmodified screenshots or media supplied with the project.
+
 ## Installation guides
 
 | Guide | Purpose |
