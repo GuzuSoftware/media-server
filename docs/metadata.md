@@ -15,9 +15,9 @@ Scan the library and inspect a representative film and a multi-season show. Veri
 1. Inspect the item's actual path and existing metadata without renaming any media.
 2. Use Jellyfin's Identify option where available (normally for movies or the parent show) and search for the correct title/year or enter the correct provider identifier. Select the matching result.
 3. Edit incorrect display metadata or refresh the item's metadata when appropriate; understand any overwrite options before applying them. Check the show's ordering and season/episode numbering against the chosen provider.
-4. Scan again if necessary and verify the result. A corrected display title is not proof that the underlying file was renamed, and no physical rename is needed for a metadata-only correction.
+4. Scan again if necessary and verify the result. You can correct the title shown in Jellyfin without renaming the file on disk.
 
-Metadata cannot reliably repair every incorrect physical folder structure or episode mapping. For example, separately downloaded season folders may be interpreted as different shows; an ambiguous filename may lack the information required to identify an episode. Check the supported [TV show naming conventions](https://jellyfin.org/docs/general/server/media/shows/) and provider's ordering. Provider identifiers can also be used in filenames, but do not modify an actively seeded path outside qBittorrent to add one.
+Metadata cannot reliably repair every misorganized directory or episode mapping. For example, separately downloaded season folders may be interpreted as different shows; an ambiguous filename may lack the information required to identify an episode. Check the supported [TV show naming conventions](https://jellyfin.org/docs/general/server/media/shows/) and provider's ordering. Provider identifiers can also be used in filenames, but do not modify an actively seeded path outside qBittorrent to add one.
 
 ## When physical reorganization is necessary
 

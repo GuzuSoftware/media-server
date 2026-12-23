@@ -14,9 +14,9 @@ This is a read-only technical reference, not an unattended installer or a place 
 
 ### Advanced remote access — secure hybrid setup
 
-Already running locally? [Add remote access one route at a time](docs/hybrid-access.md). Use OpenSSH over Tailscale, protect qBittorrent with Cloudflare Access and choose VPN or HTTPS for Jellyfin playback. The guide includes firewall examples, a mobile hotspot test and router recovery. LAN-only remains the default.
+Already running locally? [Add remote access one route at a time](docs/hybrid-access.md). Use OpenSSH over Tailscale, protect qBittorrent with Cloudflare Access and choose VPN or HTTPS for Jellyfin playback. The guide includes firewall examples, external network tests and recovery after a router change. LAN-only remains the default.
 
-![Hybrid access routes for administrators and family members](diagrams/hybrid-access.svg)
+![Hybrid access routes for administration and media playback](diagrams/hybrid-access.svg)
 
 ## What your media server can look like
 

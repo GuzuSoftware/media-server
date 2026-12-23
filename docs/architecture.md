@@ -75,7 +75,7 @@ Staging and library directories should be on the verified media volume. [Seeding
 
 ![Client-managed relocation and metadata identification](../diagrams/managed-relocation.svg)
 
-qBittorrent can move the finished data from the incomplete directory to its final library destination, updating its own mapping. Jellyfin reads that same payload and identifies display metadata without physically renaming it. Use [seeding](seeding.md) for the required permission and retention checks and [metadata](metadata.md) for identification and season layout correction.
+qBittorrent can move the finished data from the incomplete directory to its final library destination, updating its own mapping. Jellyfin reads the same files and retrieves metadata without changing their names. Use [seeding](seeding.md) for the required permission and retention checks and [metadata](metadata.md) for identification and season layout correction.
 
 ## AI installation workflow
 

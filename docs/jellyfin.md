@@ -1,6 +1,6 @@
 # Jellyfin installation and configuration
 
-Jellyfin serves finished media to browsers, mobile applications and compatible television clients. It does not need to administer the download service.
+Jellyfin streams media to web browsers and compatible client applications. It does not need to administer the download service.
 
 ## Install from a supported source
 
@@ -45,7 +45,7 @@ Disable external access until the chosen access profile is configured. Do not en
 
 ## Metadata and identification
 
-Enable the applicable metadata and image providers in the library settings. Jellyfin includes TMDb, OMDb and local NFO support; official optional providers such as TheTVDB may be available through the plugin catalog. Prefer identifying and correcting displayed titles through metadata rather than renaming physical media. Follow [metadata and identification](metadata.md) for provider selection, misidentified movies and multi-season series. A metadata provider is not a file organizer; do not assume it physically renames files or repairs every directory hierarchy.
+Enable the applicable metadata and image providers in the library settings. Jellyfin includes TMDb, OMDb and local NFO support; official optional providers such as TheTVDB may be available through the plugin catalog. Prefer identifying and correcting displayed titles through metadata rather than renaming files on disk. Follow [metadata and identification](metadata.md) for provider selection, misidentified movies and multi-season series. A metadata provider is not a file organizer; do not assume it physically renames files or repairs every directory hierarchy.
 
 When qBittorrent still seeds the same physical files, never move or rename them outside the torrent client. Use metadata-only corrections first; if a physical change is necessary, follow [seeding](seeding.md). Check the original file mapping and seed availability after changes.
 

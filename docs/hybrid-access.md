@@ -1,14 +1,14 @@
 # Advanced remote access — secure hybrid setup
 
-Keep [local access](networking.md) working while adding only the routes you need. This example uses Ubuntu Server 24.04, native systemd services, a Windows laptop and a single Ethernet interface. A family member can watch media without access to the server shell or download manager.
+Keep [local access](networking.md) working while adding only the routes you need. The server examples use Ubuntu Server 24.04 with systemd and one Ethernet interface. The admin device needs an SSH client and Tailscale. The client commands below use Windows PowerShell. On other platforms, adapt the shell syntax and key paths. Viewers need only a Jellyfin account and access to the playback endpoint.
 
 ![Three independent connections for SSH, private Web UI administration and media playback](../diagrams/hybrid-access.svg)
 
 | Who | Entry point | Required controls |
 | --- | --- | --- |
-| Administrator on an enrolled laptop | OpenSSH over Tailscale | Restricted tailnet policy and SSH key |
+| Administrator using an enrolled device | OpenSSH over Tailscale | Restricted tailnet policy and SSH key |
 | Administrator in a browser | `https://torrent.example.com` | Cloudflare Access, validated tunnel and qBittorrent login |
-| Family member | `https://stream.example.com` or private VPN | Jellyfin account with playback permissions only |
+| Viewer | `https://stream.example.com` or private VPN | Jellyfin account with playback permissions only |
 | Trusted LAN client | Current local address | Scoped firewall rules and application login |
 
 Use your own values privately. Replace every angle-bracket placeholder before running a command. Keep a working session open. Before changing networking, arrange a local console or independent recovery path. A VPN cannot rescue a host that has lost connectivity.
@@ -48,13 +48,13 @@ Get-Content -Raw "$key.pub" | ssh $lan 'umask 077 && mkdir -p ~/.ssh && tr -d "\
 ssh -o IdentitiesOnly=yes -o PreferredAuthentications=publickey -i $key $lan
 ```
 
-Run the test in a separate session. The key passphrase stays on the laptop. Keep the existing fallback until both LAN and remote key logins work.
+Run the test in a separate session. Enter the key passphrase only on the admin device. Keep the existing fallback until both LAN and remote key logins work.
 
 ## 3. Add a private SSH route
 
 This uses the existing OpenSSH daemon over Tailscale. Leave the separate Tailscale SSH feature off for this procedure. Review [tailnet access controls](https://tailscale.com/docs/features/access-control) first. Allow only the intended admin identity and devices to reach the server on TCP 22. Review other grants and broad defaults since permissions can accumulate.
 
-For a fresh Noble installation with curl and no existing Tailscale repository, follow the [signed package instructions](https://pkgs.tailscale.com/stable/#ubuntu-noble). Run one command at a time and stop on error. If already enrolled, inspect `tailscale status` before changing anything.
+For a new Ubuntu 24.04 LTS (Noble) installation with curl and no existing Tailscale repository, follow the [signed package instructions](https://pkgs.tailscale.com/stable/#ubuntu-noble). Run one command at a time and stop on error. If already enrolled, inspect `tailscale status` before changing anything.
 
 ```sh
 work=$(mktemp -d)
@@ -78,7 +78,7 @@ tailscale ping $vpn
 ssh -o IdentitiesOnly=yes -o PreferredAuthentications=publickey -i $key "<USER>@$vpn"
 ```
 
-A successful ping alone does not establish SSH access. Repeat the login from a phone hotspot with the laptop disconnected from home Ethernet and Wi-Fi. Only the laptop needs the VPN client. Verify a client outside the permitted group cannot connect.
+Disconnect the admin device from the server’s LAN and use an independent network, such as a mobile hotspot. Keep Tailscale active on the server and admin device. The hotspot only provides internet access. Open a new SSH session to verify authentication, then confirm that a device outside the permitted group cannot connect.
 
 ## 4. Scope the firewall
 
@@ -144,7 +144,7 @@ A proxy may make multiple clients appear under one address. Confirm this from lo
 Record outcomes privately as passed, failed or untested. Repeat after a planned reboot and again after a router change.
 
 - On the LAN, open a fresh SSH session and verify local playback and Web UI access as intended.
-- From the hotspot, verify key login, a real media stream and the complete torrent list after both logins. Use an authorized sample for upload testing.
+- From an external network, verify SSH key authentication, start playback in Jellyfin and check the torrent list after signing in through Access and qBittorrent. Test uploads with a .torrent file for content you have permission to share.
 - From a separate unauthorized identity, verify denial. Confirm no direct WAN access to the internal listeners over IPv4 or IPv6.
 - Check `systemctl is-enabled ssh.socket tailscaled cloudflared jellyfin qbittorrent` and actual service health. Adapt unit names for socket or service activation. Allow time for network enrollment after boot.
 - Keep a private record of the working paths, host fingerprint, policy, key expiry, current lease, backup locations, last test and console fallback. Store secrets separately. A reboot test does not verify a full restore.

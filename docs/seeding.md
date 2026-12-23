@@ -8,7 +8,7 @@ Use only content you are authorized to distribute. A private tracker's hit-and-r
 
 ## Select a storage model before downloading
 
-For a space-efficient single-payload installation, use client-managed relocation when the existing torrent names and layout are compatible with Jellyfin. Independent copying is the isolation-first default; it is not required for continued seeding. Review [metadata identification](metadata.md) before considering any physical rename.
+For a space-efficient single-payload installation, use client-managed relocation when the existing torrent names and layout are compatible with Jellyfin. Independent copying is the isolation-first default; it is not required for continued seeding. Review [metadata identification](metadata.md) before renaming files on disk.
 
 | Model | qBittorrent data | Jellyfin data | Consequences |
 | --- | --- | --- | --- |
