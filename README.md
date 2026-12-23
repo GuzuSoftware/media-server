@@ -12,6 +12,12 @@ A technical knowledge base for building, configuring, securing and maintaining a
 
 This is a read-only technical reference, not an unattended installer or a place to store personal deployment data. Your configuration, credentials, backups and recovery records remain in your own private environment. Confirm all placeholder values and software-version compatibility before applying commands.
 
+### Advanced remote access — secure hybrid setup
+
+Already running locally? [Add remote access one route at a time](docs/hybrid-access.md). Use OpenSSH over Tailscale, protect qBittorrent with Cloudflare Access and choose VPN or HTTPS for Jellyfin playback. The guide includes firewall examples, a mobile hotspot test and router recovery. LAN-only remains the default.
+
+![Hybrid access routes for administrators and family members](diagrams/hybrid-access.svg)
+
 ## What your media server can look like
 
 Jellyfin provides a graphical media library for browsing movies and TV shows, with cover artwork, search, filters, favorites and collections.

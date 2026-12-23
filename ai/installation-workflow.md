@@ -12,7 +12,7 @@ The reference uses native Linux services. For an existing installation, do not r
 6. Continue qBittorrent first-run setup, authentication and persistent service configuration. Confirm the actual download paths, group and creation mask.
 7. Install and configure [Jellyfin](../docs/jellyfin.md), set the mount dependency and scoped library permissions, and add finished libraries. Configure [metadata providers and identification](../docs/metadata.md) without physical renaming of any shared active torrent payload.
 8. Test the [media workflow](../docs/media-management.md) with authorized disposable content. Verify recognition and client playback, and verify [seeding continuity](../docs/seeding.md) against the selected storage model and tracker obligations.
-9. Only if explicitly selected, configure [remote access](../docs/remote-access.md) after authentication and origin restrictions are ready.
+9. Only if explicitly selected, configure [remote access](../docs/remote-access.md) after authentication and origin restrictions are ready. For a hybrid deployment, follow the [staged guide](../docs/hybrid-access.md) and verify each route separately before moving on.
 10. Complete applicable [verification checks](../docs/verification.md), establish [backup and recovery](../docs/backup-and-recovery.md), and explain [maintenance](../docs/maintenance.md).
 
 For beginners, present one command or interface action at a time; wait for its result. Do not send a long shell script that combines disk changes, network changes and installation. Explain whether a command is read-only, needs approval or can affect data.

@@ -11,6 +11,8 @@ Remote access is opt-in. Media playback and administration are separate services
 
 Never expose qBittorrent's Web UI directly to the internet. Keep native logins enabled for both applications.
 
+For a worked example combining these profiles, follow the [hybrid setup and recovery guide](hybrid-access.md).
+
 ## Private VPN
 
 Install a suitable private VPN on the server and authorized devices using current upstream instructions. A managed mesh VPN such as Tailscale is one option; a self-managed VPN is another. Confirm client support, service terms and bandwidth before selecting one. A domain is not required for access through a VPN address.
